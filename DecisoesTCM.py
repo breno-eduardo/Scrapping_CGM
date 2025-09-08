@@ -611,22 +611,7 @@ def executar_scraping():
 
         #Aproximação: cada linha tem cerca de 15 de altura no Excel
         ws.row_dimensions[cell.row].height = max_lines * 15
-    #for col in ws.iter_cols(min_row=1, max_row=ws.max_row):
-        #col_letter = get_column_letter(col[0].column)
-
-        #if col_letter in ['E', 'G', 'H']:
-           # continue  # Pula as colunas G e H
-
-       # max_length = 0
-       # for cell in col:
-          #  if cell.value:
-          #      cell_length = len(str(cell.value))
-           #     if cell_length > max_length:
-           #         max_length = cell_length
-
-       # adjusted_width = max_length + 2
-       # ws.column_dimensions[col_letter].width = adjusted_width
-
+    
     wb.save(arquivo_excel)
 
 
